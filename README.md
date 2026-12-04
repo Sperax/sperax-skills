@@ -125,7 +125,7 @@ Each skill is a standalone `SKILL.md` file with YAML frontmatter — designed fo
 
 ```bash
 # Install the CLI
-npm install -g @openclaw/clawhub
+npm install -g clawhub@0.27.0
 
 # Search for Sperax skills
 clawhub search sperax

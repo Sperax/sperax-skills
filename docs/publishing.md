@@ -12,7 +12,7 @@ How to publish Sperax Skills to ClawHub and other registries.
 
 ```bash
 # Install
-npm install -g @openclaw/clawhub
+npm install -g clawhub@0.27.0
 
 # Login (opens browser for GitHub OAuth)
 clawhub login
