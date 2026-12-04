@@ -1,6 +1,6 @@
 # Sperax Skills
 
-> 38 open-source AI agent skills for DeFi, Web3, and the Sperax ecosystem.
+> 41 open-source AI agent skills for DeFi, Web3, and the Sperax ecosystem.
 > Published to ClawHub (clawhub.ai). MIT licensed.
 
 ## Skills
@@ -20,9 +20,9 @@
 - **dca-strategy-guide**: Guide to Dollar Cost Averaging (DCA) in crypto — strategy setup, frequency optimization, asset selection, automation tools, and performance tracking. Use when helping users set up DCA plans, compare DCA vs lump sum, or automate recurring purchases.
 - **defi-dashboard-building**: Guide to building DeFi analytics dashboards with free APIs — data architecture, API integration patterns, key metrics, visualization strategies, and a complete reference of free endpoints. Use when helping users create custom DeFi monitoring tools or understand how analytics platforms work.
 - **defi-lending-guide**: Comprehensive guide to DeFi lending — protocol comparison, supply/borrow mechanics, health factor management, liquidation risks, and yield optimization. Covers Aave V3, Compound V3, Spark, and Radiant. Use when helping users lend, borrow, or manage lending positions.
-- **defillama-analytics-guide**: Master the DeFi Llama API — the best free, keyless, rate-limit-free API for DeFi data. Covers TVL, protocol stats, yield pools, stablecoin analytics, token prices, chain comparisons, and bridge volumes. Essential for any AI agent working with DeFi market intelligence.
 - **defi-risk-assessment**: Framework for evaluating DeFi protocol risk — smart contract audits, TVL analysis, governance structure, oracle dependencies, and token economics. Use when helping users assess protocol safety, compare DeFi options, or identify red flags before depositing funds.
 - **defi-yield-strategies**: Comprehensive guide to DeFi yield farming strategies — lending, liquidity provision, auto-compounding, stablecoin yield, and risk management. Use when helping users find yield, evaluate farming opportunities, or understand DeFi yield mechanics.
+- **defillama-analytics-guide**: Master the DeFi Llama API — the best free, keyless, rate-limit-free API for DeFi data. Covers TVL, protocol stats, yield pools, stablecoin analytics, token prices, chain comparisons, and bridge volumes. Essential for any AI agent working with DeFi market intelligence.
 - **erc8004-agent-identity**: Complete guide to ERC-8004 — the open standard for on-chain AI agent identity, reputation, and validation. Covers agent registration as NFTs, reputation signals, validator attestations, and multi-chain deployment across 12 chains. Essential for building trustless AI agent ecosystems.
 - **gas-optimization-guide**: Gas mechanics across EVM chains — how gas works, L1 vs L2 costs, transaction timing strategies, gas price APIs, and practical optimization tips. Covers Ethereum, Arbitrum, Base, Optimism, and Polygon with real cost comparisons. Use when helping users minimize transaction costs.
 - **impermanent-loss-explained**: Practical guide to impermanent loss (IL) in DeFi liquidity provision. Covers IL calculation for V2 and V3 pools, break-even analysis, fee offset estimation, and mitigation strategies. Use when explaining IL to users, calculating potential losses, or recommending LP strategies.

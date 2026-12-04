@@ -24,13 +24,13 @@ while [[ $# -gt 0 ]]; do
 done
 
 # Check CLI is available
-if ! command -v clawhub &>/dev/null; then
-  echo "❌ ClawHub CLI not found. Install: npm install -g @openclaw/clawhub"
+if [ "$DRY_RUN" != true ] && ! command -v clawhub &>/dev/null; then
+  echo "❌ ClawHub CLI not found. Install: npm install -g clawhub@0.27.0"
   exit 1
 fi
 
 # Check auth
-if ! clawhub whoami &>/dev/null; then
+if [ "$DRY_RUN" != true ] && ! clawhub whoami &>/dev/null; then
   echo "❌ Not authenticated. Run: clawhub login"
   exit 1
 fi
@@ -51,14 +51,14 @@ for skill_dir in "$SKILLS_DIR"/*/; do
 
   # Skip if only publishing changed and no changes detected
   if [ "$CHANGED_ONLY" = true ]; then
-    if ! git diff --name-only HEAD~1 | grep -q "$skill_dir"; then
+    if ! git diff --name-only HEAD~1 | grep -qF -- "$skill_dir/"; then
       skipped=$((skipped + 1))
       continue
     fi
   fi
 
   # Derive display name from slug
-  name=$(echo "$slug" | sed 's/-/ /g' | sed 's/\b\w/\u&/g')
+  name=$(echo "$slug" | tr '-' ' ' | awk '{for(i=1;i<=NF;i++)$i=toupper(substr($i,1,1)) substr($i,2)}1')
 
   if [ "$DRY_RUN" = true ]; then
     echo "  [DRY RUN] Would publish: $slug v$VERSION ($name)"
@@ -70,7 +70,7 @@ for skill_dir in "$SKILLS_DIR"/*/; do
         --name "$name" \
         --version "$VERSION" \
         --tags latest \
-        --changelog "Published from sperax-skills repo" 2>/dev/null; then
+        --changelog "Published from sperax-skills repo"; then
       echo "✅"
       published=$((published + 1))
     else

@@ -8,12 +8,13 @@ set -euo pipefail
 SKILLS_DIR="skills"
 SUMMARY_FILE="llms.txt"
 FULL_FILE="llms-full.txt"
+SKILL_COUNT=$(find "$SKILLS_DIR" -mindepth 2 -maxdepth 2 -name SKILL.md | wc -l | tr -d " ")
 
 # Generate llms.txt (summary)
 {
   echo "# Sperax Skills"
   echo ""
-  echo "> 38 open-source AI agent skills for DeFi, Web3, and the Sperax ecosystem."
+  echo "> ${SKILL_COUNT} open-source AI agent skills for DeFi, Web3, and the Sperax ecosystem."
   echo "> Published to ClawHub (clawhub.ai). MIT licensed."
   echo ""
   echo "## Skills"
@@ -44,7 +45,7 @@ echo "✅ Generated $SUMMARY_FILE ($(wc -l < "$SUMMARY_FILE") lines)"
 {
   echo "# Sperax Skills — Complete Reference"
   echo ""
-  echo "> Full content of all 38 skills. For summary, see llms.txt."
+  echo "> Full content of all ${SKILL_COUNT} skills. For summary, see llms.txt."
   echo ""
 
   for skill_dir in "$SKILLS_DIR"/*/; do
