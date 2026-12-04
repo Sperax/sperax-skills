@@ -3696,7 +3696,7 @@ ERC-8004 provides the infra layer for on-chain agent marketplaces:
 |----------|-----|
 | ERC-8004 Spec | https://eips.ethereum.org/EIPS/eip-8004 |
 | Best Practices | https://github.com/nirholas/best-practices |
-| Agent Creator UI | https://github.com/nirholas/erc8004-agent-creator |
+| Agent Creator UI | https://github.com/Sperax/erc8004-agents |
 | Demo Agent | https://github.com/nirholas/erc-8004-demo-agent |
 | Solidity Contracts | https://github.com/nirholas/erc-8004-contracts |
 | Subgraph | https://github.com/nirholas/subgraph |
