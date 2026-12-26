@@ -46,7 +46,7 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Skills-41-FF6B6B?style=flat-square" alt="41 Skills">&nbsp;
+  <img src="https://img.shields.io/badge/Skills-42-FF6B6B?style=flat-square" alt="42 Skills">&nbsp;
   <img src="https://img.shields.io/badge/Categories-8-4ECDC4?style=flat-square" alt="8 Categories">&nbsp;
   <img src="https://img.shields.io/badge/Lines-7,500+-F7DC6F?style=flat-square" alt="7,500+ Lines">&nbsp;
   <img src="https://img.shields.io/badge/OpenClaw_Compatible-✓-A6E3A1?style=flat-square" alt="OpenClaw Compatible">
@@ -226,6 +226,7 @@ These skills are automatically loaded by [SperaxOS](https://github.com/sperax/sp
 | [`subgraph-development-guide`](skills/subgraph-development-guide/) | The Graph — schema, mappings, deployment, queries |
 | [`smart-contract-reading-guide`](skills/smart-contract-reading-guide/) | Reading verified contracts, Solidity for non-devs, ABI decoding |
 | [`nft-analytics-guide`](skills/nft-analytics-guide/) | Floor prices, wash trading, ERC-721/1155/8004, valuation |
+| [`treasury-payment-readiness`](skills/treasury-payment-readiness/) | Reconcile multisig payments against settled funds, pending bridges and lending positions |
 | [`cross-chain-bridge-guide`](skills/cross-chain-bridge-guide/) | Bridge architectures, trust assumptions, security history |
 | [`defi-dashboard-building`](skills/defi-dashboard-building/) | Building analytics with free APIs |
 
